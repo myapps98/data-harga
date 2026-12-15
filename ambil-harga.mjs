@@ -27,19 +27,24 @@ async function get(url, accept = 'text/html') {
 //   "Harga Beli Emas Rp 2,495,000/gr" -> harga jual Antam (beli emas baru)
 //   "Harga Jual Emas Rp 2,223,000/gr" -> buyback
 async function antam() {
-  const { chromium } = await import('playwright');
+  const { chromium, devices } = await import('playwright');
   const browser = await chromium.launch();
   try {
-    const page = await browser.newPage({
-      userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36',
-      viewport: { width: 1280, height: 2000 },
+    // Dibuka seperti HP Android, sama seperti yang dilakukan aplikasi
+    const context = await browser.newContext({
+      ...devices['Pixel 7'],
+      locale: 'id-ID',
+      timezoneId: 'Asia/Jakarta',
     });
+    const page = await context.newPage();
     await page.goto('https://logammulia.com/', { waitUntil: 'domcontentloaded', timeout: 60_000 });
     const buyRe = /Harga\s+Beli\s+Emas\s*Rp\s*([\d.,]+)\s*\/\s*gr/i;
     const sellRe = /Harga\s+Jual\s+Emas\s*Rp\s*([\d.,]+)\s*\/\s*gr/i;
     const updRe = /Terakhir\s+diperbarui:\s*([^\n]+)/i;
+    let last = '';
     for (let i = 0; i < 45; i++) {
       const text = await page.evaluate(() => (document.body && document.body.innerText) || '');
+      last = text;
       const buy = text.match(buyRe);
       const sell = text.match(sellRe);
       if (buy && sell && digits(buy[1]) > 0 && digits(sell[1]) > 0) {
@@ -50,7 +55,10 @@ async function antam() {
       }
       await page.waitForTimeout(1000);
     }
-    throw new Error('Harga Antam tidak terbaca di halaman');
+    // Catat petunjuk supaya penyebabnya bisa dilihat di harga.json
+    const title = await page.title().catch(() => '');
+    const snippet = last.replace(/\s+/g, ' ').trim().slice(0, 300);
+    throw new Error(`Harga Antam tidak terbaca. Judul halaman: "${title}". Awal teks: ${snippet}`);
   } finally {
     await browser.close();
   }
