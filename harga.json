@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T12:02:17.416Z",
+  "updatedAt": "2026-12-15T12:08:19.941Z",
   "brands": {
     "emasku": {
       "perGram": {
@@ -8,7 +8,7 @@
         "buyback": 2151000
       },
       "siteUpdated": "2026-12-15 12:11",
-      "fetchedAt": "2026-12-15T12:02:17.416Z"
+      "fetchedAt": "2026-12-15T12:08:19.941Z"
     },
     "ubs_resmi": {
       "sizes": [
@@ -79,7 +79,7 @@
         }
       ],
       "siteUpdated": null,
-      "fetchedAt": "2026-12-15T12:02:17.416Z"
+      "fetchedAt": "2026-12-15T12:08:19.941Z"
     },
     "galeri24": {
       "sizes": [
@@ -140,7 +140,7 @@
         }
       ],
       "siteUpdated": "Selasa, 15 Desember 2026",
-      "fetchedAt": "2026-12-15T12:02:17.416Z"
+      "fetchedAt": "2026-12-15T12:08:19.941Z"
     },
     "ubs": {
       "sizes": [
@@ -196,7 +196,7 @@
         }
       ],
       "siteUpdated": "Selasa, 15 Desember 2026",
-      "fetchedAt": "2026-12-15T12:02:17.416Z"
+      "fetchedAt": "2026-12-15T12:08:19.941Z"
     },
     "lotus": {
       "sizes": [
@@ -232,7 +232,7 @@
         }
       ],
       "siteUpdated": "Selasa, 15 Desember 2026",
-      "fetchedAt": "2026-12-15T12:02:17.416Z"
+      "fetchedAt": "2026-12-15T12:08:19.941Z"
     },
     "retro": {
       "sizes": [
@@ -283,10 +283,10 @@
         }
       ],
       "siteUpdated": "Selasa, 15 Desember 2026",
-      "fetchedAt": "2026-12-15T12:02:17.416Z"
+      "fetchedAt": "2026-12-15T12:08:19.941Z"
     }
   },
   "errors": {
-    "antam": "Harga Antam tidak terbaca di halaman"
+    "antam": "Harga Antam tidak terbaca. Judul halaman: \"Access Denied\". Awal teks: Access Denied You don't have permission to access \"http://logammulia.com/\" on this server. Reference #18.3d51c317.1797336500.dd014e13 https://errors.edgesuite.net/18.3d51c317.1797336500.dd014e13"
   }
 }
