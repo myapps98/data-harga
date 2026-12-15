@@ -1,0 +1,292 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-15T12:02:17.416Z",
+  "brands": {
+    "emasku": {
+      "perGram": {
+        "sell": 2287000,
+        "buyback": 2151000
+      },
+      "siteUpdated": "2026-12-15 12:11",
+      "fetchedAt": "2026-12-15T12:02:17.416Z"
+    },
+    "ubs_resmi": {
+      "sizes": [
+        {
+          "weight": 0.05,
+          "sell": 201300,
+          "buyback": 108000
+        },
+        {
+          "weight": 0.1,
+          "sell": 320900,
+          "buyback": 217000
+        },
+        {
+          "weight": 0.25,
+          "sell": 730600,
+          "buyback": 542000
+        },
+        {
+          "weight": 0.5,
+          "sell": 1317500,
+          "buyback": 1085000
+        },
+        {
+          "weight": 1,
+          "sell": 2310800,
+          "buyback": 2171000
+        },
+        {
+          "weight": 2,
+          "sell": 4609300,
+          "buyback": 4343000
+        },
+        {
+          "weight": 3,
+          "sell": 6897600,
+          "buyback": 6515000
+        },
+        {
+          "weight": 4,
+          "sell": 9162700,
+          "buyback": 8687000
+        },
+        {
+          "weight": 5,
+          "sell": 11302800,
+          "buyback": 10859000
+        },
+        {
+          "weight": 10,
+          "sell": 22407000,
+          "buyback": 21718000
+        },
+        {
+          "weight": 25,
+          "sell": 55837400,
+          "buyback": 54295000
+        },
+        {
+          "weight": 50,
+          "sell": 111282000,
+          "buyback": 108590000
+        },
+        {
+          "weight": 100,
+          "sell": 222411300,
+          "buyback": 217180000
+        }
+      ],
+      "siteUpdated": null,
+      "fetchedAt": "2026-12-15T12:02:17.416Z"
+    },
+    "galeri24": {
+      "sizes": [
+        {
+          "weight": 0.5,
+          "sell": 1224000,
+          "buyback": 1097000
+        },
+        {
+          "weight": 1,
+          "sell": 2335000,
+          "buyback": 2199000
+        },
+        {
+          "weight": 2,
+          "sell": 4614000,
+          "buyback": 4390000
+        },
+        {
+          "weight": 5,
+          "sell": 11449000,
+          "buyback": 10976000
+        },
+        {
+          "weight": 10,
+          "sell": 22837000,
+          "buyback": 21953000
+        },
+        {
+          "weight": 25,
+          "sell": 56786000,
+          "buyback": 54613000
+        },
+        {
+          "weight": 50,
+          "sell": 113482000,
+          "buyback": 109227000
+        },
+        {
+          "weight": 100,
+          "sell": 226851000,
+          "buyback": 218455000
+        },
+        {
+          "weight": 250,
+          "sell": 565733000,
+          "buyback": 543435000
+        },
+        {
+          "weight": 500,
+          "sell": 1131465000,
+          "buyback": 1086870000
+        },
+        {
+          "weight": 1000,
+          "sell": 2262930000,
+          "buyback": 2173741000
+        }
+      ],
+      "siteUpdated": "Selasa, 15 Desember 2026",
+      "fetchedAt": "2026-12-15T12:02:17.416Z"
+    },
+    "ubs": {
+      "sizes": [
+        {
+          "weight": 0.5,
+          "sell": 1275000,
+          "buyback": 1087000
+        },
+        {
+          "weight": 1,
+          "sell": 2358000,
+          "buyback": 2175000
+        },
+        {
+          "weight": 2,
+          "sell": 4679000,
+          "buyback": 4351000
+        },
+        {
+          "weight": 5,
+          "sell": 11561000,
+          "buyback": 10878000
+        },
+        {
+          "weight": 10,
+          "sell": 23000000,
+          "buyback": 21757000
+        },
+        {
+          "weight": 25,
+          "sell": 57389000,
+          "buyback": 54126000
+        },
+        {
+          "weight": 50,
+          "sell": 114541000,
+          "buyback": 108253000
+        },
+        {
+          "weight": 100,
+          "sell": 228993000,
+          "buyback": 216506000
+        },
+        {
+          "weight": 250,
+          "sell": 572311000,
+          "buyback": 539657000
+        },
+        {
+          "weight": 500,
+          "sell": 1143279000,
+          "buyback": 1079315000
+        }
+      ],
+      "siteUpdated": "Selasa, 15 Desember 2026",
+      "fetchedAt": "2026-12-15T12:02:17.416Z"
+    },
+    "lotus": {
+      "sizes": [
+        {
+          "weight": 1,
+          "sell": 2386000,
+          "buyback": 2175000
+        },
+        {
+          "weight": 5,
+          "sell": 11816000,
+          "buyback": 10878000
+        },
+        {
+          "weight": 10,
+          "sell": 23563000,
+          "buyback": 21757000
+        },
+        {
+          "weight": 25,
+          "sell": 58626000,
+          "buyback": 54126000
+        },
+        {
+          "weight": 50,
+          "sell": 117122000,
+          "buyback": 108253000
+        },
+        {
+          "weight": 100,
+          "sell": 234165000,
+          "buyback": 216506000
+        }
+      ],
+      "siteUpdated": "Selasa, 15 Desember 2026",
+      "fetchedAt": "2026-12-15T12:02:17.416Z"
+    },
+    "retro": {
+      "sizes": [
+        {
+          "weight": 0.5,
+          "sell": 1259000,
+          "buyback": 1087000
+        },
+        {
+          "weight": 1,
+          "sell": 2339000,
+          "buyback": 2175000
+        },
+        {
+          "weight": 2,
+          "sell": 4603000,
+          "buyback": 4351000
+        },
+        {
+          "weight": 3,
+          "sell": 6816000,
+          "buyback": 6527000
+        },
+        {
+          "weight": 5,
+          "sell": 11427000,
+          "buyback": 10878000
+        },
+        {
+          "weight": 10,
+          "sell": 22753000,
+          "buyback": 21757000
+        },
+        {
+          "weight": 25,
+          "sell": 56741000,
+          "buyback": 54126000
+        },
+        {
+          "weight": 50,
+          "sell": 113426000,
+          "buyback": 108253000
+        },
+        {
+          "weight": 100,
+          "sell": 226628000,
+          "buyback": 216506000
+        }
+      ],
+      "siteUpdated": "Selasa, 15 Desember 2026",
+      "fetchedAt": "2026-12-15T12:02:17.416Z"
+    }
+  },
+  "errors": {
+    "antam": "Harga Antam tidak terbaca di halaman"
+  }
+}
