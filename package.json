@@ -1,0 +1,8 @@
+{
+  "name": "data-harga",
+  "private": true,
+  "type": "module",
+  "description": "Pengambil harga emas untuk aplikasi Buku Emas",
+  "scripts": { "ambil": "node ambil-harga.mjs" },
+  "dependencies": { "playwright": "^1.49.0" }
+}
